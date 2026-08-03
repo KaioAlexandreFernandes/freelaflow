@@ -1,3 +1,4 @@
+import cors from "cors";
 import express from "express";
 
 import database from "./config/database.js";
@@ -6,6 +7,12 @@ import projectRoutes from "./routes/projectRoutes.js";
 
 const app = express();
 const PORT = 3001;
+
+app.use(
+  cors({
+    origin: "http://localhost:5173"
+  })
+);
 
 app.use(express.json());
 

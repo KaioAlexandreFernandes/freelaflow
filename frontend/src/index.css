@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #020617;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family:
+    Inter,
+    Arial,
+    sans-serif;
+  background:
+    radial-gradient(
+      circle at top left,
+      #172554 0,
+      transparent 34%
+    ),
+    #020617;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
